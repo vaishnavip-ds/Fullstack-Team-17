@@ -1,0 +1,4 @@
+src/main/java/__PACKAGE__/CheckoutController.java
+src/main/java/__PACKAGE__/CheckoutService.java
+src/main/resources/templates/checkout.html
+src/test/java/__PACKAGE__/CheckoutFlowTest.java

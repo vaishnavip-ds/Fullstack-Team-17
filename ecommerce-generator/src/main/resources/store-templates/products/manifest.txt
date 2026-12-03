@@ -1,0 +1,7 @@
+src/main/java/__PACKAGE__/Product.java
+src/main/java/__PACKAGE__/ProductRepository.java
+src/main/java/__PACKAGE__/ProductSeed.java
+src/main/java/__PACKAGE__/ProductService.java
+src/main/java/__PACKAGE__/ProductsController.java
+src/main/resources/templates/product.html
+src/main/resources/templates/products.html

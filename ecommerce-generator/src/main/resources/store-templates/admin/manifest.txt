@@ -1,0 +1,3 @@
+src/main/java/__PACKAGE__/AdminController.java
+src/main/resources/templates/admin.html
+src/test/java/__PACKAGE__/AdminAccessTest.java

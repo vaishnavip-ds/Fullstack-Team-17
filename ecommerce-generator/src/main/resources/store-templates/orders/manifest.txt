@@ -1,0 +1,7 @@
+src/main/java/__PACKAGE__/CustomerOrder.java
+src/main/java/__PACKAGE__/OrderLine.java
+src/main/java/__PACKAGE__/OrderRepository.java
+src/main/java/__PACKAGE__/OrderService.java
+src/main/java/__PACKAGE__/OrdersController.java
+src/main/resources/templates/order.html
+src/main/resources/templates/orders.html
