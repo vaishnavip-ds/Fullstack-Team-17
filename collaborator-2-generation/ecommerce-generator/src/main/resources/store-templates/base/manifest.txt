@@ -1,0 +1,12 @@
+gitignore.template
+README.md
+pom.xml
+src/main/java/__PACKAGE__/HomeController.java
+src/main/java/__PACKAGE__/OpenSecurity.java
+src/main/java/__PACKAGE__/StoreApplication.java
+src/main/resources/application.properties
+src/main/resources/static/store.css
+src/main/resources/templates/error.html
+src/main/resources/templates/home.html
+src/test/java/__PACKAGE__/StoreApplicationTest.java
+src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker
